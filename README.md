@@ -1,4 +1,9 @@
-# OpenGeoPortal
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/images/ogp-logo-dark.svg">
+    <img src=".github/images/ogp-logo.svg" alt="OpenGeoPortal" width="240">
+  </picture>
+</h1>
 
 An open-source, self-hosted portal for geographic data, maps and apps.
 Content builds on itself: **Data → Services → Layers → Maps → Apps**.
