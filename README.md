@@ -159,3 +159,10 @@ This removes the containers, the database, uploaded files and the images. It kee
 ```bash
 docker compose down -v --rmi all
 ```
+
+## Licence
+
+Copyright © 2026 GeoAI Group B.V
+
+These files are free software under the [GNU General Public License](LICENSE), version 3 or (at your option) any later
+version (`GPL-3.0-or-later`), like OpenGeoPortal itself. They come without any warranty.
